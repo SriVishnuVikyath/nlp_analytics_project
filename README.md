@@ -81,7 +81,10 @@ The selected TF-IDF model is published at
 The Gradio app is prepared locally at `app.py`. Space creation returned HTTP
 402: this Hugging Face account requires a PRO subscription to host a Gradio
 Space on free CPU hardware. The model repository contains the trained
-classifier and model card, not the abstract CSV.
+classifier and model card, not the abstract CSV. Hugging Face documents that
+Gradio and Docker Spaces require a paid plan for personal accounts; Static
+Spaces are free but do not run this Gradio app
+([Spaces overview](https://huggingface.co/docs/hub/spaces-overview)).
 
 - Model repository: https://huggingface.co/srivishnuvikyaths/signal-desk-tfidf
 - Gradio Space: pending an eligible Space plan
