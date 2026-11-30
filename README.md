@@ -85,7 +85,7 @@ classifier and model card, not the abstract CSV.
 
 - Model repository: https://huggingface.co/srivishnuvikyaths/signal-desk-tfidf
 - Gradio Space: pending an eligible Space plan
-- GitHub repository: https://github.com/SriVishnuVikyath/nlp_analytics_project (capstone-only push pending)
+- GitHub repository: https://github.com/SriVishnuVikyath/nlp_analytics_project
 
 ## Repository contents
 
