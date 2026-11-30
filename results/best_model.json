@@ -1,0 +1,12 @@
+{
+  "model": "classical_tfidf",
+  "selection_metric": "validation macro-F1",
+  "validation_macro_f1": 0.6994625853266793,
+  "model_path": "models/classical_tfidf.joblib",
+  "labels": [
+    "cs.AI",
+    "cs.CL",
+    "cs.CV",
+    "cs.LG"
+  ]
+}

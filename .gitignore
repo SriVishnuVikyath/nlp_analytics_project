@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.py[cod]
+
+# Collected abstracts and derived text splits stay local unless redistribution
+# permission has been confirmed for every included submission.
+data/raw/*.csv
+data/processed/*.csv
+results/predictions/
+
+# Trained checkpoints are uploaded to the model repository, not this code repo.
+models/
+

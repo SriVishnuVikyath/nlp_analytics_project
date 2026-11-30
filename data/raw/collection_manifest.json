@@ -1,0 +1,42 @@
+{
+  "source": "arXiv public Atom API",
+  "source_url": "https://export.arxiv.org/api/query",
+  "collected_at_utc": "2026-11-30T07:37:59.683594+00:00",
+  "sampling_seed": 42,
+  "main_period": "2022-01-01 through 2026-11-30",
+  "shifted_period": "2018-01-01 through 2020-12-31",
+  "label_definition": "arXiv primary category",
+  "text_field": "abstract",
+  "class_counts": {
+    "cs.CL": {
+      "main": 500,
+      "shifted": 50
+    },
+    "cs.CV": {
+      "main": 500,
+      "shifted": 50
+    },
+    "cs.LG": {
+      "main": 500,
+      "shifted": 50
+    },
+    "cs.AI": {
+      "main": 500,
+      "shifted": 50
+    }
+  },
+  "total_main": 2000,
+  "total_shifted": 200,
+  "personal_data_collected": false,
+  "sampling_method": "Random sample from API results sorted by submitted date descending.",
+  "sampled_date_ranges": {
+    "main": {
+      "earliest": "2026-11-02",
+      "latest": "2026-11-27"
+    },
+    "shifted": {
+      "earliest": "2020-12-07",
+      "latest": "2020-12-31"
+    }
+  }
+}

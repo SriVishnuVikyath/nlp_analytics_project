@@ -1,0 +1,42 @@
+{
+  "seed": 42,
+  "cleaning": "collapse whitespace; discard empty rows; deduplicate by arXiv ID and normalized abstract",
+  "rows_before_cleaning": 2200,
+  "rows_after_empty_removal_and_id_dedup": 2200,
+  "rows_after_text_dedup": 2200,
+  "removed_empty_or_duplicate_ids": 0,
+  "removed_duplicate_texts": 0,
+  "split_sizes": {
+    "train": 1400,
+    "validation": 300,
+    "test": 300,
+    "shifted_test": 200
+  },
+  "class_counts": {
+    "train": {
+      "cs.AI": 350,
+      "cs.CL": 350,
+      "cs.CV": 350,
+      "cs.LG": 350
+    },
+    "validation": {
+      "cs.AI": 75,
+      "cs.CL": 75,
+      "cs.CV": 75,
+      "cs.LG": 75
+    },
+    "test": {
+      "cs.AI": 75,
+      "cs.CL": 75,
+      "cs.CV": 75,
+      "cs.LG": 75
+    },
+    "shifted_test": {
+      "cs.AI": 50,
+      "cs.CL": 50,
+      "cs.CV": 50,
+      "cs.LG": 50
+    }
+  },
+  "shifted_source_rows_excluded_from_training": true
+}
