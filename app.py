@@ -10,6 +10,11 @@ import gradio as gr
 import joblib
 import numpy as np
 from huggingface_hub import hf_hub_download
+try:
+    import spaces
+except ImportError:  # Local CPU development; Hugging Face installs `spaces` in ZeroGPU builds.
+    class spaces:  # type: ignore[no-redef]
+        GPU = staticmethod(lambda function: function)
 
 
 ROOT = Path(__file__).resolve().parent
@@ -31,6 +36,7 @@ def load_pipeline():
 PIPELINE = load_pipeline()
 
 
+@spaces.GPU
 def predict_top3(text: str) -> dict[str, float]:
     cleaned = re.sub(r"\s+", " ", (text or "")).strip()
     if not cleaned:

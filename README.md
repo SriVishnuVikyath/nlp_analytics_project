@@ -78,16 +78,18 @@ weights and prediction text are not tracked in this code repository.
 
 The selected TF-IDF model is published at
 [srivishnuvikyaths/signal-desk-tfidf](https://huggingface.co/srivishnuvikyaths/signal-desk-tfidf).
-The Gradio app is prepared locally at `app.py`. Space creation returned HTTP
-402: this Hugging Face account requires a PRO subscription to host a Gradio
-Space on free CPU hardware. The model repository contains the trained
-classifier and model card, not the abstract CSV. Hugging Face documents that
-Gradio and Docker Spaces require a paid plan for personal accounts; Static
-Spaces are free but do not run this Gradio app
-([Spaces overview](https://huggingface.co/docs/hub/spaces-overview)).
+The public Gradio demo runs on Hugging Face ZeroGPU:
+[The Signal Desk Space](https://huggingface.co/spaces/srivishnuvikyaths/the-signal-desk).
+Its prediction callback uses the ZeroGPU decorator to request dynamic hardware;
+the lightweight TF-IDF calculation itself runs on CPU. One sample remote
+prediction was verified successfully. Free ZeroGPU accounts have a limited
+daily GPU quota, as documented in the
+[ZeroGPU guide](https://huggingface.co/docs/hub/spaces-zerogpu). The model
+repository contains the trained classifier and model card, not the abstract
+CSV.
 
 - Model repository: https://huggingface.co/srivishnuvikyaths/signal-desk-tfidf
-- Gradio Space: pending an eligible Space plan
+- Gradio Space: https://huggingface.co/spaces/srivishnuvikyaths/the-signal-desk (ZeroGPU)
 - GitHub repository: https://github.com/SriVishnuVikyath/nlp_analytics_project
 
 ## Repository contents

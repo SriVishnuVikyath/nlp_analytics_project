@@ -6,7 +6,7 @@ import io
 import json
 from pathlib import Path
 
-from huggingface_hub import HfApi, get_token
+from huggingface_hub import HfApi, SpaceHardware, get_token
 from huggingface_hub.errors import HfHubHTTPError
 
 
@@ -44,12 +44,19 @@ def main() -> None:
     )
 
     try:
-        api.create_repo(space_repo, repo_type="space", space_sdk="gradio", private=False, exist_ok=True)
+        api.create_repo(
+            space_repo,
+            repo_type="space",
+            space_sdk="gradio",
+            space_hardware=SpaceHardware.ZERO_A10G,
+            private=False,
+            exist_ok=True,
+        )
     except HfHubHTTPError as error:
         status = getattr(getattr(error, "response", None), "status_code", None)
         if status == 402:
             print(f"Model published: https://huggingface.co/{model_repo}")
-            print("Space creation is blocked by the account plan (HTTP 402). Gradio Spaces require PRO on this account.")
+            print("Space creation is blocked by the Hugging Face account eligibility or plan (HTTP 402).")
             raise SystemExit(2) from error
         raise
     uploads = (
